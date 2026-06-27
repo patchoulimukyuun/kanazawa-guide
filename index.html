@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金沢 家族旅行ガイド 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #B8972A;
+    --gold-light: #E8D080;
+    --gold-pale: #F9F4E8;
+    --ink: #1C1A14;
+    --ink-mid: #4A4535;
+    --ink-soft: #7A7260;
+    --paper: #FDFAF4;
+    --paper-warm: #F4EFE0;
+    --lacquer: #8B1A1A;
+    --sea: #2A5F7A;
+    --sea-light: #E4F0F6;
+    --serif: 'Noto Serif JP', Georgia, serif;
+    --sans: 'Noto Sans JP', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.7;
+    font-size: 15px;
+    font-weight: 300;
+  }
+
+  /* ─── COVER PAGE ─── */
+  .cover {
+    position: relative;
+    height: 100vh;
+    min-height: 640px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--ink);
+  }
+
+  .cover-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(160deg, rgba(139,26,26,0.35) 0%, transparent 50%),
+      linear-gradient(0deg, rgba(28,26,20,0.9) 0%, rgba(28,26,20,0.3) 60%),
+      url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1400&q=80') center/cover no-repeat;
+  }
+
+  .cover-content {
+    position: relative;
+    text-align: center;
+    padding: 2rem;
+    max-width: 700px;
+  }
+
+  .cover-eyebrow {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.35em;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+
+  .cover-title {
+    font-family: var(--serif);
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.5rem;
+  }
+
+  .cover-title span {
+    color: var(--gold-light);
+  }
+
+  .cover-subtitle {
+    font-family: var(--serif);
+    font-size: clamp(1rem, 2.5vw, 1.35rem);
+    font-weight: 300;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 3rem;
+    letter-spacing: 0.05em;
+  }
+
+  .cover-meta {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .cover-meta-item {
+    text-align: center;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .cover-meta-value {
+    display: block;
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    line-height: 1;
+    margin-bottom: 0.2rem;
+  }
+
+  .cover-meta-label {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .cover-divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 2rem auto;
+    opacity: 0.6;
+  }
+
+  .cover-scroll {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255,255,255,0.4);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  .cover-scroll::after {
+    content: '';
+    display: block;
+    width: 1px;
+    height: 40px;
+    background: rgba(255,255,255,0.2);
+    margin: 0.5rem auto 0;
+  }
+
+  /* ─── LAYOUT SECTIONS ─── */
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+  }
+
+  .page + .page {
+    border-top: 0.5px solid rgba(184,151,42,0.2);
+  }
+
+  /* ─── SECTION LABEL ─── */
+  .section-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 1rem;
+  }
+
+  .section-lead {
+    font-size: 1.05rem;
+    color: var(--ink-mid);
+    max-width: 600px;
+    line-height: 1.85;
+    margin-bottom: 3rem;
+    font-weight: 300;
+  }
+
+  .gold-rule {
+    width: 40px;
+    height: 2px;
+    background: var(--gold);
+    margin-bottom: 2rem;
+  }
+
+  /* ─── INTRO PULL QUOTE ─── */
+  .pull-quote {
+    border-left: 3px solid var(--gold);
+    padding: 1.2rem 2rem;
+    margin: 3rem 0;
+    background: var(--gold-pale);
+    border-radius: 0 8px 8px 0;
+  }
+
+  .pull-quote p {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    font-weight: 300;
+    color: var(--ink-mid);
+    line-height: 1.75;
+  }
+
+  /* ─── ACCESS BANNER ─── */
+  .access-banner {
+    background: var(--ink);
+    color: #fff;
+    border-radius: 16px;
+    padding: 2.5rem 3rem;
+    margin: 3rem 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .access-banner h3 {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .access-banner p {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.7;
+  }
+
+  .access-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.8rem 1.2rem;
+    background: rgba(255,255,255,0.05);
+    border: 0.5px solid rgba(184,151,42,0.3);
+    border-radius: 8px;
+    margin-top: 0.75rem;
+  }
+
+  .access-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  .access-detail strong {
+    display: block;
+    font-size: 0.95rem;
+    color: #fff;
+    font-weight: 400;
+    margin-bottom: 0.1rem;
+  }
+
+  .access-detail span {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.45);
+  }
+
+  /* ─── SCHEDULE TIMELINE ─── */
+  .day-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .day-badge {
+    flex-shrink: 0;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: var(--lacquer);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  }
+
+  .day-badge .day-num {
+    font-family: var(--serif);
+    font-size: 1.6rem;
+    font-weight: 300;
+    line-height: 1;
+  }
+
+  .day-badge .day-word {
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+
+  .day-theme {
+    font-family: var(--serif);
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: var(--ink);
+  }
+
+  .day-theme small {
+    display: block;
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    font-weight: 300;
+    margin-top: 0.2rem;
+  }
+
+  .timeline {
+    position: relative;
+    padding-left: 2rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--gold), rgba(184,151,42,0.1));
+  }
+
+  .timeline-item {
+    position: relative;
+    padding-bottom: 2.5rem;
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 1.5rem;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 2px solid var(--paper);
+  }
+
+  .timeline-time {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+    padding-top: 2px;
+  }
+
+  .timeline-body {}
+
+  .timeline-place {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 0.3rem;
+  }
+
+  .timeline-desc {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-bottom: 0.6rem;
+  }
+
+  .timeline-tags {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+  }
+
+  .tag {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 20px;
+  }
+
+  .tag-baby {
+    background: #E8F4E8;
+    color: #2E6B2E;
+  }
+
+  .tag-gourmet {
+    background: #FFF0E0;
+    color: #8B4A00;
+  }
+
+  .tag-sight {
+    background: var(--sea-light);
+    color: var(--sea);
+  }
+
+  .tag-tip {
+    background: #F9E8E8;
+    color: var(--lacquer);
+  }
+
+  .timeline-image {
+    margin-top: 0.8rem;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 160px;
+  }
+
+  .timeline-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* ─── GOURMET SECTION ─── */
+  .gourmet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .gourmet-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 0.5px solid rgba(0,0,0,0.07);
+  }
+
+  .gourmet-img {
+    height: 160px;
+    overflow: hidden;
+  }
+
+  .gourmet-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+  }
+
+  .gourmet-card:hover .gourmet-img img {
+    transform: scale(1.04);
+  }
+
+  .gourmet-body {
+    padding: 1.1rem 1.25rem;
+  }
+
+  .gourmet-name {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 400;
+    margin-bottom: 0.25rem;
+    color: var(--ink);
+  }
+
+  .gourmet-sub {
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
+  .gourmet-price {
+    display: inline-block;
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    color: var(--gold);
+    font-weight: 500;
+  }
+
+  /* ─── BABY TIPS BOX ─── */
+  .baby-tips {
+    background: linear-gradient(135deg, #FFF9F0 0%, #FDEFDE 100%);
+    border: 1px solid rgba(184,151,42,0.25);
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    margin: 3rem 0;
+  }
+
+  .baby-tips-title {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: var(--ink);
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .baby-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  .baby-tip-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .baby-tip-icon {
+    font-size: 1.3rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+  }
+
+  .baby-tip-text {
+    font-size: 0.88rem;
+    color: var(--ink-mid);
+    line-height: 1.65;
+  }
+
+  .baby-tip-text strong {
+    display: block;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 0.15rem;
+  }
+
+  /* ─── SPOT FEATURE ─── */
+  .feature-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 2.5rem 0;
+    min-height: 320px;
+  }
+
+  .feature-split.reverse { direction: rtl; }
+  .feature-split.reverse > * { direction: ltr; }
+
+  .feature-img {
+    overflow: hidden;
+  }
+
+  .feature-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .feature-text {
+    background: var(--ink);
+    padding: 2.5rem 2.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .feature-text.light {
+    background: var(--paper-warm);
+  }
+
+  .feature-eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+  }
+
+  .feature-name {
+    font-family: var(--serif);
+    font-size: 1.7rem;
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+  }
+
+  .feature-text.light .feature-name {
+    color: var(--ink);
+  }
+
+  .feature-desc {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.75;
+    margin-bottom: 1.2rem;
+  }
+
+  .feature-text.light .feature-desc {
+    color: var(--ink-soft);
+  }
+
+  .feature-detail {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .feature-text.light .feature-detail {
+    color: var(--ink-soft);
+  }
+
+  /* ─── HOTEL SECTION ─── */
+  .hotel-card {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 0.5px solid rgba(0,0,0,0.08);
+    margin-bottom: 1.5rem;
+    background: #fff;
+  }
+
+  .hotel-img {
+    overflow: hidden;
+    min-height: 200px;
+  }
+
+  .hotel-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hotel-body {
+    padding: 1.8rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .hotel-name {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 300;
+    color: var(--ink);
+    margin-bottom: 0.3rem;
+  }
+
+  .hotel-location {
+    font-size: 0.82rem;
+    color: var(--gold);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.8rem;
+  }
+
+  .hotel-desc {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+
+  .hotel-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .hotel-feature {
+    font-size: 0.78rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background: var(--gold-pale);
+    color: var(--ink-mid);
+    border: 0.5px solid rgba(184,151,42,0.3);
+  }
+
+  /* ─── FOOTER ─── */
+  .guide-footer {
+    background: var(--ink);
+    color: rgba(255,255,255,0.4);
+    text-align: center;
+    padding: 3rem 2rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+  }
+
+  .guide-footer .footer-logo {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    color: var(--gold-light);
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+  }
+
+  /* ─── MAP PLACEHOLDER ─── */
+  .map-embed {
+    width: 100%;
+    height: 300px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 0.5px solid rgba(0,0,0,0.1);
+    margin: 2rem 0;
+    background: var(--paper-warm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+
+  /* ─── BUDGET BOX ─── */
+  .budget-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+
+  .budget-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.2rem 1.4rem;
+    border: 0.5px solid rgba(0,0,0,0.07);
+    text-align: center;
+  }
+
+  .budget-amount {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+
+  .budget-label {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+  }
+
+  .budget-total {
+    background: var(--ink);
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+  }
+
+  .budget-total-label {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .budget-total-amount {
+    font-family: var(--serif);
+    font-size: 1.8rem;
+    font-weight: 300;
+    color: var(--gold-light);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) {
+    .feature-split, .hotel-card { grid-template-columns: 1fr; }
+    .feature-split.reverse { direction: ltr; }
+    .feature-img { height: 200px; }
+    .hotel-img { min-height: 180px; }
+    .access-banner { grid-template-columns: 1fr; }
+    .timeline-item { grid-template-columns: 55px 1fr; }
+    .page { padding: 3rem 1.25rem; }
+  }
+
+  @media print {
+    .cover { height: auto; padding: 6rem 2rem; min-height: unset; }
+    .cover-bg { background-color: var(--ink) !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     COVER
+═══════════════════════════════════════════ -->
+<section class="cover">
+  <div class="cover-bg"></div>
+  <div class="cover-content">
+    <p class="cover-eyebrow">Family Travel Guide 2025</p>
+    <h1 class="cover-title">金<span>沢</span></h1>
+    <p class="cover-subtitle">海と工芸と美食の城下町へ — 家族ではじめる北陸の旅</p>
+    <div class="cover-divider"></div>
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <span class="cover-meta-value">1泊2日</span>
+        <span class="cover-meta-label">旅程</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-value">8月前半</span>
+        <span class="cover-meta-label">出発時期</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-value">大人2 + 赤ちゃん</span>
+        <span class="cover-meta-label">ご家族構成</span>
+      </div>
+    </div>
+  </div>
+  <div class="cover-scroll">Scroll</div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE 1 — INTRO & ACCESS
+═══════════════════════════════════════════ -->
+<section class="page">
+  <p class="section-label">Introduction</p>
+  <h2 class="section-title">なぜ、今、金沢なのか。</h2>
+  <div class="gold-rule"></div>
+  <p class="section-lead">
+    加賀百万石の栄華が今も息づく金沢は、のどぐろ・カニ・治部煮など日本屈指の食文化と、
+    兼六園・ひがし茶屋街・21世紀美術館が半径2km圏内に集まるコンパクトな観光都市。
+    熱海・仙台・名古屋・宮古島と旅してきたオオノ家が、まだ踏み込んでいなかった北陸の宝。
+    赤ちゃんと一緒でも無理なく楽しめる、贅沢すぎない理想のサイズ感がここにあります。
+  </p>
+
+  <div class="pull-quote">
+    <p>「金沢はコンパクト。観光スポット間の移動が短く、赤ちゃんが疲れる前に次の場所へ移れる。グルメも文化も、1泊2日に全部詰め込める奇跡の街。」</p>
+  </div>
+
+  <div class="access-banner">
+    <div>
+      <h3>大宮からのアクセス</h3>
+      <p>北陸新幹線「かがやき」利用なら乗り換えなし。大きな荷物はロッカーに預けて身軽に観光できます。現地はバスで十分まわれます。</p>
+    </div>
+    <div>
+      <div class="access-badge">
+        <div class="access-icon">🚄</div>
+        <div class="access-detail">
+          <strong>大宮 → 金沢（北陸新幹線）</strong>
+          <span>約2時間20分 / 指定席 約¥12,000〜</span>
+        </div>
+      </div>
+      <div class="access-badge">
+        <div class="access-icon">🚌</div>
+        <div class="access-detail">
+          <strong>城下まちバス 1日フリー券</strong>
+          <span>¥500 / 主要観光地をすべてカバー</span>
+        </div>
+      </div>
+      <div class="access-badge">
+        <div class="access-icon">🚗</div>
+        <div class="access-detail">
+          <strong>レンタカーは不要</strong>
+          <span>バスで十分まわれるコンパクト都市</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE 2 — DAY 1 SCHEDULE
+═══════════════════════════════════════════ -->
+<section class="page">
+  <p class="section-label">Itinerary</p>
+
+  <div class="day-header">
+    <div class="day-badge">
+      <span class="day-num">1</span>
+      <span class="day-word">Day</span>
+    </div>
+    <div class="day-theme">
+      到着・市場・庭園・アート
+      <small>金沢の王道を贅沢に</small>
+    </div>
+  </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-time">10:00</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🥁 金沢駅・鼓門</div>
+        <p class="timeline-desc">
+          世界で最も美しい駅の一つに数えられる鼓門でまず記念撮影。
+          駅構内「金沢駅こどもらんど」は授乳室・おむつ替え台完備の無料スペース。
+          到着してすぐ赤ちゃんのお世話ができる安心の拠点です。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-baby">👶 授乳室あり</span>
+          <span class="tag tag-sight">撮影スポット</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-time">11:30</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🐟 近江町市場でランチ</div>
+        <p class="timeline-desc">
+          「金沢の台所」と呼ばれる近江町市場。のどぐろ丼・海鮮丼・カニ汁など
+          新鮮な日本海の幸を思いきり楽しんで。市場内は通路が狭い箇所があるため
+          ベビーカーより抱っこ紐がおすすめ。市場1Fに休憩スペースあり。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-gourmet">🍣 のどぐろ丼</span>
+          <span class="tag tag-baby">👶 抱っこ紐推奨</span>
+        </div>
+        <div class="timeline-image">
+          <img src="https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=800&q=75" alt="新鮮な海鮮" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-time">14:00</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🌿 兼六園</div>
+        <p class="timeline-desc">
+          日本三名園のひとつ。広大な庭園は8月は7:00〜17:30開園。
+          日差しが強くなる午後は、園内茶屋「時雨亭」の座敷でひと休み。
+          石畳はベビーカーで通れる道も多いが、抱っこ紐がより快適。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-sight">世界遺産級の庭園</span>
+          <span class="tag tag-tip">💡 早朝or午後遅めが涼しい</span>
+        </div>
+        <div class="timeline-image">
+          <img src="https://images.unsplash.com/photo-1590253230532-a67f6bc61c9e?w=800&q=75" alt="日本庭園" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-time">16:00</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🎨 金沢21世紀美術館</div>
+        <p class="timeline-desc">
+          兼六園のすぐ隣。屋外の芝生広場は赤ちゃんを寝かせてのんびりできるファミリー向け空間。
+          館内には要予約の託児室もあり、大人がゆっくりアートを楽しむことも可能。
+          有名な「スイミング・プール」はオンライン事前予約推奨。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-baby">👶 託児室あり（要予約）</span>
+          <span class="tag tag-sight">現代アート</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-time">19:00</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🏨 ホテルチェックイン・夕食</div>
+        <p class="timeline-desc">
+          近江町市場や香林坊エリアのホテルへ。夕食は治部煮や加賀料理が楽しめる
+          地元の割烹・料亭か、ホテル近くのレストランで。赤ちゃんは抱っこ紐のまま
+          入れるカジュアルな和食処がおすすめ。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-gourmet">🍱 治部煮・加賀料理</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE 3 — DAY 2 SCHEDULE
+═══════════════════════════════════════════ -->
+<section class="page">
+  <div class="day-header">
+    <div class="day-badge" style="background: var(--sea);">
+      <span class="day-num">2</span>
+      <span class="day-word">Day</span>
+    </div>
+    <div class="day-theme">
+      茶屋街・グルメ・お土産
+      <small>金沢の風情を余韻まで</small>
+    </div>
+  </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-time">9:00</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🏮 ひがし茶屋街</div>
+        <p class="timeline-desc">
+          江戸時代の茶屋建築が連なる金沢随一の美しい街並み。
+          朝早めに訪れると観光客が少なく、赤ちゃんのペースでゆっくり散策できます。
+          石畳は抱っこ紐推奨。金箔ソフトクリームは旅の思い出に。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-sight">重要伝統的建造物群保存地区</span>
+          <span class="tag tag-gourmet">🍦 金箔ソフト</span>
+        </div>
+        <div class="timeline-image">
+          <img src="https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=75" alt="日本の古い街並み" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-time">11:00</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🥢 グリルオーツカでランチ</div>
+        <p class="timeline-desc">
+          金沢名物「ハントンライス」発祥の地元人気店。
+          とろりとした卵とデミグラスソース、サクサクのフライが絶妙。
+          お子様歓迎の雰囲気で、子連れでも気軽に入れます。
+          混雑するので到着時間は早め推奨（11時開店〜）。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-gourmet">🍳 ハントンライス</span>
+          <span class="tag tag-tip">💡 早めの入店を</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-time">13:00</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🛍️ 近江町市場・お土産タイム</div>
+        <p class="timeline-desc">
+          2日目のお土産はここで。加賀棒茶・金箔コスメ・治部煮の素など
+          金沢らしいアイテムを揃えて。冷蔵の海産物をクール便で
+          自宅に送るのも◎。授乳やおむつ替えは市場内施設を利用。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-gourmet">お土産</span>
+          <span class="tag tag-baby">👶 授乳スペースあり</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-time">14:30</div>
+      <div class="timeline-body">
+        <div class="timeline-place">🚄 金沢駅・帰路へ</div>
+        <p class="timeline-desc">
+          駅構内「あんと」でお土産の追加購入も忘れずに。
+          銘菓「加賀棒茶」「辻口のスイーツ」は外さない定番。
+          赤ちゃんが疲れていたら新幹線の乗車前に「金沢駅こどもらんど」でひと休み。
+        </p>
+        <div class="timeline-tags">
+          <span class="tag tag-gourmet">🍵 加賀棒茶</span>
+          <span class="tag tag-baby">👶 こどもらんど</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE 4 — GOURMET FEATURE
+═══════════════════════════════════════════ -->
+<section class="page">
+  <p class="section-label">Gourmet Guide</p>
+  <h2 class="section-title">金沢で食べたい、この5皿。</h2>
+  <div class="gold-rule"></div>
+  <p class="section-lead">
+    「天下の台所」大阪に次ぐ食文化を誇る金沢。日本海の幸と加賀百万石が育んだ
+    食材の豊かさは、一度食べると忘れられません。
+  </p>
+
+  <div class="gourmet-grid">
+
+    <div class="gourmet-card">
+      <div class="gourmet-img">
+        <img src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=600&q=75" alt="のどぐろ料理" loading="lazy">
+      </div>
+      <div class="gourmet-body">
+        <div class="gourmet-name">のどぐろ丼</div>
+        <p class="gourmet-sub">白身のトロとも称される高級魚。金沢でしか食べられない鮮度で、口にとろけるような脂の甘さを体験して。</p>
+        <span class="gourmet-price">¥2,500〜 / 近江町市場</span>
+      </div>
+    </div>
+
+    <div class="gourmet-card">
+      <div class="gourmet-img">
+        <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=600&q=75" alt="和食" loading="lazy">
+      </div>
+      <div class="gourmet-body">
+        <div class="gourmet-name">治部煮</div>
+        <p class="gourmet-sub">鴨肉とすだれ麩を合わせた加賀藩伝来の郷土料理。とろみのある出汁が冬でも夏でも体に沁みる、金沢の心の味。</p>
+        <span class="gourmet-price">¥1,800〜 / 市内割烹</span>
+      </div>
+    </div>
+
+    <div class="gourmet-card">
+      <div class="gourmet-img">
+        <img src="https://images.unsplash.com/photo-1617196034099-1f8871dec51f?w=600&q=75" alt="海鮮" loading="lazy">
+      </div>
+      <div class="gourmet-body">
+        <div class="gourmet-name">ハントンライス</div>
+        <p class="gourmet-sub">卵でとじたライスの上にフライを乗せ、デミグラスソースとタルタルをかけた金沢B級グルメの王様。</p>
+        <span class="gourmet-price">¥1,200〜 / グリルオーツカ</span>
+      </div>
+    </div>
+
+    <div class="gourmet-card">
+      <div class="gourmet-img">
+        <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&q=75" alt="ソフトクリーム" loading="lazy">
+      </div>
+      <div class="gourmet-body">
+        <div class="gourmet-name">金箔ソフトクリーム</div>
+        <p class="gourmet-sub">本物の金箔をまとったソフトクリームは、ひがし茶屋街の映えスポット。旅の思い出に必ず食べておきたい一品。</p>
+        <span class="gourmet-price">¥900〜 / 箔一 茶屋街店</span>
+      </div>
+    </div>
+
+    <div class="gourmet-card">
+      <div class="gourmet-img">
+        <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=600&q=75" alt="お茶" loading="lazy">
+      </div>
+      <div class="gourmet-body">
+        <div class="gourmet-name">加賀棒茶</div>
+        <p class="gourmet-sub">ほうじ茶をベースにした金沢の銘茶。香ばしく深い香りが特徴で、自宅への手土産としても最高。丸八製茶場が有名。</p>
+        <span class="gourmet-price">¥800〜 / 丸八製茶場</span>
+      </div>
+    </div>
+
+    <div class="gourmet-card">
+      <div class="gourmet-img">
+        <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=600&q=75" alt="おにぎり" loading="lazy">
+      </div>
+      <div class="gourmet-body">
+        <div class="gourmet-name">海鮮丼</div>
+        <p class="gourmet-sub">近江町市場の海鮮丼は種類豊富。ウニ・イクラ・白海老など日本海の恵みが一度に楽しめる。赤ちゃんのそばで食べやすいランチ。</p>
+        <span class="gourmet-price">¥1,800〜 / 近江町市場内</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE 5 — SPOT FEATURES
+═══════════════════════════════════════════ -->
+<section class="page">
+  <p class="section-label">Highlight Spots</p>
+  <h2 class="section-title">旅を彩る、4つの場所。</h2>
+  <div class="gold-rule"></div>
+
+  <div class="feature-split">
+    <div class="feature-img">
+      <img src="https://images.unsplash.com/photo-1590253230532-a67f6bc61c9e?w=700&q=75" alt="兼六園" loading="lazy">
+    </div>
+    <div class="feature-text">
+      <p class="feature-eyebrow">Kenroku-en</p>
+      <h3 class="feature-name">兼六園</h3>
+      <p class="feature-desc">日本三名園のひとつ。加賀前田家が長年かけて完成させた大名庭園は、広大な敷地に池・滝・茶屋が点在。8月は夕刻の涼しい時間帯の散策がおすすめ。</p>
+      <div class="feature-detail">
+        <span>📍 金沢市兼六町1</span>
+        <span>🕐 7:00〜17:30（8月）</span>
+        <span>💴 大人¥320 / 小学生以下無料</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-split reverse" style="margin-top: 1.5rem;">
+    <div class="feature-img">
+      <img src="https://images.unsplash.com/photo-1578637387939-43c525550085?w=700&q=75" alt="ひがし茶屋街" loading="lazy">
+    </div>
+    <div class="feature-text light">
+      <p class="feature-eyebrow">Higashiyama</p>
+      <h3 class="feature-name">ひがし茶屋街</h3>
+      <p class="feature-desc">1820年に加賀藩が整備した茶屋街。紅殻格子の建物が連なる美しい景観は国の重要伝統的建造物群保存地区に指定。朝9時前は観光客が少なく、写真も撮りやすい。</p>
+      <div class="feature-detail">
+        <span>📍 金沢市東山1丁目</span>
+        <span>🕐 散策自由（各店舗は9〜17時頃）</span>
+        <span>💴 散策無料</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-split" style="margin-top: 1.5rem;">
+    <div class="feature-img">
+      <img src="https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=700&q=75" alt="近江町市場" loading="lazy">
+    </div>
+    <div class="feature-text">
+      <p class="feature-eyebrow">Omicho Market</p>
+      <h3 class="feature-name">近江町市場</h3>
+      <p class="feature-desc">300年以上の歴史を持つ「金沢の台所」。200以上の店舗が軒を連ね、新鮮な海産物・青果・惣菜が並ぶ。市場内の食堂でのランチは旅の定番コース。</p>
+      <div class="feature-detail">
+        <span>📍 金沢市上近江町50</span>
+        <span>🕐 9:00〜17:00（定休日：不定休）</span>
+        <span>💴 入場無料（飲食・購入は別途）</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE 6 — BABY TIPS & HOTEL
+═══════════════════════════════════════════ -->
+<section class="page">
+
+  <div class="baby-tips">
+    <div class="baby-tips-title">
+      👶 赤ちゃん連れ 実践チェックリスト
+    </div>
+    <div class="baby-tips-grid">
+      <div class="baby-tip-item">
+        <div class="baby-tip-icon">🌡️</div>
+        <div class="baby-tip-text">
+          <strong>8月の暑さ対策</strong>
+          屋外観光は午前中か16時以降に集中。昼間は屋内施設（21世紀美術館、近江町市場）を優先。保冷剤・うちわ必携。
+        </div>
+      </div>
+      <div class="baby-tip-item">
+        <div class="baby-tip-icon">🎒</div>
+        <div class="baby-tip-text">
+          <strong>移動は抱っこ紐メイン</strong>
+          ひがし茶屋街・近江町は石畳や狭い通路あり。ベビーカーは兼六園・21美の広場で活躍。両方持参推奨。
+        </div>
+      </div>
+      <div class="baby-tip-item">
+        <div class="baby-tip-icon">🍼</div>
+        <div class="baby-tip-text">
+          <strong>授乳・おむつ替え</strong>
+          金沢駅（こどもらんど）、近江町市場、21世紀美術館に完備。ひがし茶屋街は少ないので出発前に済ませて。
+        </div>
+      </div>
+      <div class="baby-tip-item">
+        <div class="baby-tip-icon">🏨</div>
+        <div class="baby-tip-text">
+          <strong>ホテルは和洋室を</strong>
+          畳のある和洋室タイプはおむつ替えスペースが広く使える。ベビーベッドの事前リクエストも忘れずに。
+        </div>
+      </div>
+      <div class="baby-tip-item">
+        <div class="baby-tip-icon">🍽️</div>
+        <div class="baby-tip-text">
+          <strong>飲食店は事前リサーチ</strong>
+          子連れ可の店をあらかじめピックアップ。近江町市場内の食堂は概して子連れウェルカム。個室のある店が安心。
+        </div>
+      </div>
+      <div class="baby-tip-item">
+        <div class="baby-tip-icon">📦</div>
+        <div class="baby-tip-text">
+          <strong>荷物は最小限に</strong>
+          金沢駅にコインロッカー多数あり。ホテル預けを使いながら身軽に動くのがコツ。お土産はクール便配送が便利。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="section-label" style="margin-top: 3rem;">Recommended Hotel</p>
+  <h2 class="section-title">赤ちゃん連れにおすすめ、2軒のホテル。</h2>
+  <div class="gold-rule"></div>
+
+  <div class="hotel-card">
+    <div class="hotel-img">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=75" alt="ホテル客室" loading="lazy">
+    </div>
+    <div class="hotel-body">
+      <div class="hotel-location">近江町市場 徒歩1分</div>
+      <div class="hotel-name">ホテルパシフィック金沢</div>
+      <p class="hotel-desc">
+        リノベーションされたデザインホテル。和室・洋室を完備し、赤ちゃん連れでも安心のおむつ替えスペース。
+        6歳以下添い寝無料。近江町市場まで徒歩1分で抜群のアクセス。素泊まりプランで食は外食を楽しんで。
+      </p>
+      <div class="hotel-features">
+        <span class="hotel-feature">和室あり</span>
+        <span class="hotel-feature">6歳以下添い寝無料</span>
+        <span class="hotel-feature">市場徒歩1分</span>
+        <span class="hotel-feature">デザインホテル</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hotel-card">
+    <div class="hotel-img">
+      <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=600&q=75" alt="ホテル大浴場" loading="lazy">
+    </div>
+    <div class="hotel-body">
+      <div class="hotel-location">金沢駅 車5分</div>
+      <div class="hotel-name">彩の庭ホテル</div>
+      <p class="hotel-desc">
+        和洋室完備で段差が少なく、赤ちゃん連れでもくつろげる。全室加湿器・空気清浄機付き。
+        電動アシスト自転車レンタルも。朝食バイキングは加賀野菜をふんだんに使った充実メニュー。
+        人気のアイスクリームサービスも見逃さずに。
+      </p>
+      <div class="hotel-features">
+        <span class="hotel-feature">和洋室あり</span>
+        <span class="hotel-feature">全室空気清浄機</span>
+        <span class="hotel-feature">朝食バイキング</span>
+        <span class="hotel-feature">自転車レンタル</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE 7 — BUDGET
+═══════════════════════════════════════════ -->
+<section class="page">
+  <p class="section-label">Budget Guide</p>
+  <h2 class="section-title">旅の予算の目安。</h2>
+  <div class="gold-rule"></div>
+  <p class="section-lead">大人2名・赤ちゃん1名（1泊2日）の参考予算です。選択肢によって変わりますが、計画の参考にどうぞ。</p>
+
+  <div class="budget-grid">
+    <div class="budget-item">
+      <div class="budget-amount">¥24,000</div>
+      <div class="budget-label">交通費<br><small style="color:#aaa">新幹線往復（2名）</small></div>
+    </div>
+    <div class="budget-item">
+      <div class="budget-amount">¥20,000</div>
+      <div class="budget-label">宿泊費<br><small style="color:#aaa">ホテル1泊（2名）</small></div>
+    </div>
+    <div class="budget-item">
+      <div class="budget-amount">¥16,000</div>
+      <div class="budget-label">飲食費<br><small style="color:#aaa">2日間（2名）</small></div>
+    </div>
+    <div class="budget-item">
+      <div class="budget-amount">¥1,000</div>
+      <div class="budget-label">市内交通<br><small style="color:#aaa">バス2日分</small></div>
+    </div>
+    <div class="budget-item">
+      <div class="budget-amount">¥1,500</div>
+      <div class="budget-label">入園料<br><small style="color:#aaa">兼六園など</small></div>
+    </div>
+    <div class="budget-item">
+      <div class="budget-amount">¥8,000</div>
+      <div class="budget-label">お土産<br><small style="color:#aaa">加賀棒茶・金箔など</small></div>
+    </div>
+  </div>
+
+  <div class="budget-total">
+    <span class="budget-total-label">合計目安（2名）</span>
+    <span class="budget-total-amount">約 ¥70,500</span>
+  </div>
+
+  <div class="pull-quote" style="margin-top: 2.5rem;">
+    <p>宿をグレードアップしたり、のどぐろの高級ランチを追加しても10万円以内に収まるのが金沢旅のいいところ。宮古島の直前に行く財布にも優しい旅です 🌊</p>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="guide-footer">
+  <div class="footer-logo">金沢 旅行ガイド</div>
+  <p>Family Travel Guide — 2025年8月前半版</p>
+  <p style="margin-top:0.5rem; font-size:0.72rem;">情報は2025年6月時点のものです。訪問前に各施設の最新情報をご確認ください。</p>
+</footer>
+
+</body>
+</html>
